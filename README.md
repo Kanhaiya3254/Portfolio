@@ -1,18 +1,79 @@
-# React + Vite
+<h1 align="center">💼 Kanhaiya Kumar - Developer Portfolio</h1>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<p align="center">
+  A modern and responsive personal portfolio website built using React.js to showcase my projects, skills, and experience.
+</p>
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Live Portfolio
 
-## React Compiler
+🔗 https://your-portfolio-link.vercel.app/
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+---
 
-Note: This will impact Vite dev & build performances.
+## 📌 About Me
 
-## Expanding the ESLint configuration
+I am a passionate Software Developer with hands-on experience in building responsive full-stack and frontend web applications using modern technologies like React.js, Node.js, Django, and MySQL.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+I am currently seeking **Entry-Level / Junior Developer Opportunities** where I can contribute to real-world projects, enhance my technical skills, and grow professionally in a collaborative environment.
+
+---
+
+## 🛠️ Tech Stack
+
+- ⚛️ React.js  
+- 📜 JavaScript  
+- 🌐 HTML5  
+- 🎨 CSS3  
+- 🧩 Bootstrap  
+- 🗄️ MySQL  
+- 🐍 Django  
+- 🔗 REST API  
+
+---
+
+## 📂 Featured Projects
+
+### 🌦️ Weather Monitoring Application
+- 🔗 Live Demo: https://weather-monitoring-app-mu.vercel.app/
+- Real-time temperature & humidity updates using Weather API
+- Built with HTML, CSS & JavaScript
+
+---
+
+### 🏗️ Construction Service Website
+- 🔗 Live Demo: https://construction-service-website-wuyn.vercel.app/
+- Service booking & project showcase platform
+- Developed using React.js
+
+---
+
+### 🏥 Hospital Management System
+- Admin authentication using JWT & bcrypt
+- Manage patients, doctors & appointments
+- Built using React.js, Node.js & MySQL
+
+---
+
+### 🧑‍💼 Office Employee Management System
+- Full-stack CRUD application
+- Employee record tracking system
+- Built with Python, Django & SQL
+
+---
+
+## 📬 Contact Me
+
+📧 Email: kanhaiya.kr.cse@gmail.com  
+🔗 LinkedIn: https://www.linkedin.com/in/kanhaiya-kumar-399959296  
+💻 GitHub: https://github.com/Kanhaiya3254  
+
+---
+
+## ⚙️ Installation & Setup
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Kanhaiya3254/Portfolio.git
