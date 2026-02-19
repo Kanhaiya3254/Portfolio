@@ -1,0 +1,580 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #0e1a24;
+  color: white;
+}
+
+/* NAVBAR */
+.navbar {
+  width: 100%;
+  padding: 25px 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0e1a24;
+}
+
+
+.navbar ul {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+}
+
+.navbar li {
+  cursor: pointer;
+}
+
+.logo {
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.logo i {
+  margin-right: 8px;
+  color: #ff6b4a;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100vh;
+  padding: 0 80px;
+}
+
+.hero-left {
+  max-width: 50%;
+}
+
+.hero-left h4 {
+  font-size: 22px;
+  color: #cfd9df;
+}
+
+.dot {
+  color: #ff6b4a;
+}
+
+.hero-left h2 {
+  font-size: 38px;
+  margin-top: 10px;
+}
+
+.hero-left h1 {
+  font-size: 58px;
+  margin: 10px 0 20px;
+  font-weight: 700;
+}
+
+.buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.primary {
+  background: #ff6b4a;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  cursor: pointer;
+}
+
+.outline {
+  background: transparent;
+  border: 1px solid #ff6b4a;
+  color: white;
+  padding: 12px 24px;
+  cursor: pointer;
+}
+
+/* IMAGE */
+.hero-right {
+  position: relative;
+  width: 450px;
+  height: 450px;
+  display: flex;
+  align-items: flex-end;   /* image ko thoda niche rakhega */
+  justify-content: center;
+}
+
+.circle {
+  position: absolute;
+  width: 450px;
+  height: 450px;
+  border: 20px solid #ff6b4a;
+  border-radius: 50%;
+  top: 0;
+  left: 0;
+}
+
+.profile-img {
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  object-fit: cover;
+  object-position: center 15%;  /* 🔥 yahin se face upar aayega */
+  border-radius: 50%;
+  top: 15px;
+  left: 15px;
+}
+
+/* ABOUT */
+.about {
+  display: flex;
+  justify-content: space-between;
+  padding: 70px 80px;
+  background: linear-gradient(to bottom, #0e1a24, #0b141c);
+}
+
+.about-left {
+  width: 35%;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding-top: 60px;
+}
+
+.service {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 18px;
+  position: relative;
+}
+
+.service::before {
+  content: "";
+  position: absolute;
+  left: -25px;
+  height: 50px;
+  width: 3px;
+  background: #ff6b4a;
+}
+
+.icon {
+  font-size: 24px;
+  color: #ff6b4a;
+}
+
+.about-right {
+  width: 55%;
+}
+
+.about-right h2 {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.about-right p {
+  color: #cfd9df;
+  line-height: 1.7;
+  margin-bottom: 40px;
+}
+
+.stats {
+  display: flex;
+  gap: 60px;
+}
+
+.stats h1 {
+  font-size: 40px;
+}
+
+.stats span {
+  color: #cfd9df;
+  font-size: 14px;
+}
+/* SKILLS STRIP */
+.skills-bar {
+  width: 100%;
+  background: #111f2b;
+  padding: 16px 0;
+  margin: 14px 0 22px;
+
+  border: none;
+  border-radius: 6px;
+
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);  /* 🔻 softer shadow */
+}
+
+.skills-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 80px;
+}
+
+.skills-container span {
+  color: #a7b0b5;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.6px;
+  white-space: nowrap;
+}
+
+.skills-bar {
+  margin: 6px 0 10px;   /* ⬅ upar–neeche gap kam */
+}
+.about {
+  padding: 80px 80px;   /* pehle 120px tha */
+}
+
+/* ===================== PROJECTS SECTION ===================== */
+
+.projects {
+  padding: 80px 70px;
+  background: #0e1a24;
+}
+
+/* TITLE */
+.projects-title {
+  text-align: center;
+  font-size: 44px;
+  margin-bottom: 90px;
+  font-weight: 600;
+}
+
+.projects-title .dot {
+  color: #ff6b4a;
+}
+
+/* PROJECT CARD */
+.project-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 80px;
+  margin-bottom: 140px;
+}
+
+.project-card.reverse {
+  flex-direction: row-reverse;
+}
+
+/* LEFT CONTENT */
+.project-left {
+  width: 45%;
+}
+
+.project-left h3 {
+  font-size: 30px;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+/* TECH STACK */
+.tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.tech span {
+  background: #132533;
+  padding: 6px 16px;
+  border-radius: 18px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #cfd9df;
+}
+
+/* DESCRIPTION */
+.project-left p {
+  color: #cfd9df;
+  line-height: 1.8;
+  font-size: 15px;
+  margin-bottom: 28px;
+  max-width: 95%;
+}
+
+/* BUTTONS */
+.project-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+/* RIGHT IMAGE */
+.project-right {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+}
+
+/* 🔥 SAME SIZE FOR ALL PROJECT IMAGES (NO HOVER) */
+.project-right img {
+  width: 100%;
+  max-width: 520px;     /* 👈 Construction Service Website jaisa */
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 22px 40px rgba(0, 0, 0, 0.45);
+}
+
+/* ❌ HOVER / ZOOM COMPLETELY REMOVED */
+.project-right img:hover {
+  transform: none;
+  box-shadow: 0 22px 40px rgba(0, 0, 0, 0.45);
+}
+
+/* ===================== RESPONSIVE ===================== */
+
+@media (max-width: 1024px) {
+  .projects {
+    padding: 90px 50px;
+  }
+
+  .project-left,
+  .project-right {
+    width: 50%;
+  }
+}
+
+@media (max-width: 768px) {
+  .projects {
+    padding: 80px 30px;
+  }
+
+  .projects-title {
+    font-size: 36px;
+    margin-bottom: 70px;
+  }
+
+  .project-card,
+  .project-card.reverse {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .project-left,
+  .project-right {
+    width: 100%;
+  }
+
+  .project-buttons {
+    justify-content: center;
+  }
+
+  .project-right img {
+    max-width: 90%;
+  }
+}
+/* EXCLAMATION ICON – VERY CLOSE TO "PROJECTS" */
+.projects-icon {
+  display: flex;
+  justify-content: center;
+  margin-top: -26px;   /* 👈 aur zyada upar */
+  margin-bottom: 48px;
+}
+
+.projects-icon i {
+  font-size: 52px;          /* 👈 height clearly visible */
+  color: #ff6b4a;
+  line-height: 0.9;         /* 👈 vertical gap aur kam */
+  transform: scaleY(1.35);  /* 👈 sirf height stretch */
+}
+
+.contact {
+  background: #0f1a23;
+  color: #fff;
+  padding: 40px 10% 40px; /* gap reduced */
+}
+
+.contact-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.contact-tag {
+  color: #fff;
+  font-size: 14px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.contact-left h2 {
+  font-size: 42px;
+  margin: 15px 0;
+  line-height: 1.2;
+}
+
+.contact-left p {
+  color: #cfd8dc;
+  max-width: 500px;
+  line-height: 1.6;
+}
+
+/* FORM */
+.contact-right form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.contact-right input,
+.contact-right textarea {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #455a64;
+  padding: 10px;
+  color: #fff;
+  outline: none;
+}
+
+.contact-right textarea {
+  min-height: 90px;
+  resize: none;
+}
+
+.contact-right button {
+  margin-top: 10px;
+  width: fit-content;
+  padding: 10px 28px;
+  background: #ff6b4a;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+/* FOOTER */
+.contact-footer {
+  margin-top: 60px;
+  text-align: center;
+}
+
+.contact-footer .name {
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.contact-footer .small-text {
+  font-size: 13px;
+  color: #90a4ae;
+}
+
+.socials {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.socials a {
+  color: #fff;
+  font-size: 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .contact-container {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-left h2 {
+    font-size: 34px;
+  }
+}
+
+
+/* FORCE SAME BACKGROUND THEME EVERYWHERE */
+body,
+.navbar,
+.hero,
+.about,
+.projects,
+.contact,
+.skills-bar {
+  background: #0e1a24 !important;
+}
+
+
+/* ================= EXPERIENCE SECTION ================= */
+
+.experience {
+  padding: 80px 70px;
+  background: #0e1a24;
+}
+
+.experience-container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.experience-title {
+  font-size: 40px;
+  text-align: center;
+  margin-bottom: 60px;
+  font-weight: 600;
+}
+
+.exp-icon {
+  color: #ff6b4a;
+  margin-right: 12px;
+  font-size: 34px;
+}
+
+.experience-card {
+  background: #132533;
+  padding: 35px 40px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.exp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding-bottom: 15px;
+}
+
+.experience-card h3 {
+  font-size: 22px;
+  margin-bottom: 4px;
+}
+
+.company {
+  color: #fff;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
+.duration {
+  font-size: 13px;
+  color: #cfd9df;
+}
+
+.experience-card ul {
+  padding-left: 18px;
+  color: #cfd9df;
+  line-height: 1.7;
+}
+
+.experience-card li {
+  margin-bottom: 10px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .experience {
+    padding: 70px 30px;
+  }
+
+  .exp-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+}
